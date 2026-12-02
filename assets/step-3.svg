@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="s3-title s3-desc">
+  <title id="s3-title">Step 3: Bedside diffuser releases a matching scent concept illustration</title>
+  <desc id="s3-desc">Minimal concept illustration of a ceramic bedside diffuser releasing soft mist into a warm glow.</desc>
+  <defs>
+    <radialGradient id="s3Glow" cx="50%" cy="62%" r="44%">
+      <stop offset="0%" stop-color="#C8A27C" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C8A27C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s3Mist" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#4A5D6B" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4A5D6B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" fill="#F4EFE9"/>
+  <circle cx="240" cy="190" r="126" fill="url(#s3Glow)"/>
+  <!-- Scent mist curls -->
+  <path d="M240,146 C232,122 250,104 238,80 C230,62 242,48 236,34" fill="none" stroke="url(#s3Mist)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M228,148 C214,126 226,104 212,84" fill="none" stroke="url(#s3Mist)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M252,148 C266,126 254,104 268,84" fill="none" stroke="url(#s3Mist)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Diffuser vessel -->
+  <path d="M188,256 C188,188 208,150 228,148 L252,148 C272,150 292,188 292,256 C292,261 286,264 280,264 L200,264 C194,264 188,261 188,256 Z" fill="#FFFFFF" stroke="#E2D9CE" stroke-width="1.5"/>
+  <path d="M190,242 L290,242 C291,249 292,253 292,256 C292,261 286,264 280,264 L200,264 C194,264 188,261 188,256 C188,253 189,249 190,242 Z" fill="#4A5D6B"/>
+  <rect x="224" y="251" width="32" height="3.5" rx="1.75" fill="#C8A27C"/>
+  <!-- Soft horizon line -->
+  <line x1="96" y1="264" x2="384" y2="264" stroke="#DED6CC" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

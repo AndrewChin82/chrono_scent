@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Chrono-Scent Bedside Diffuser Concept Illustration</title>
+  <desc id="hero-desc">A calm evening bedside scene featuring a sculpted ceramic scent diffuser releasing gentle mist beside a warm lamp glow.</desc>
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2ECE4"/>
+      <stop offset="100%" stop-color="#E7DFD4"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#C8A27C" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#C8A27C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#C8A27C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tableGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7C3AE"/>
+      <stop offset="100%" stop-color="#C3AB93"/>
+    </linearGradient>
+    <linearGradient id="diffuserBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7F4EF"/>
+      <stop offset="45%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5DDD3"/>
+    </linearGradient>
+    <linearGradient id="diffuserBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3E4F5B"/>
+      <stop offset="50%" stop-color="#4A5D6B"/>
+      <stop offset="100%" stop-color="#3A4954"/>
+    </linearGradient>
+    <linearGradient id="mistGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#4A5D6B" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#4A5D6B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4A5D6B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Calm bedroom wall -->
+  <rect width="800" height="520" fill="url(#wallGrad)"/>
+
+  <!-- Subtle sunlit / moonlit window shaft -->
+  <polygon points="80,0 320,0 240,390 0,390" fill="url(#windowGlow)"/>
+  <rect x="70" y="55" width="160" height="230" rx="4" fill="#FAF8F5" fill-opacity="0.45"/>
+  <line x1="150" y1="55" x2="150" y2="285" stroke="#E5DDD3" stroke-width="4"/>
+  <line x1="70" y1="170" x2="230" y2="170" stroke="#E5DDD3" stroke-width="4"/>
+
+  <!-- Soft ambient glow around diffuser -->
+  <circle cx="430" cy="275" r="220" fill="url(#warmGlow)"/>
+
+  <!-- Wooden bedside nightstand -->
+  <rect x="0" y="380" width="800" height="140" fill="url(#tableGrad)"/>
+  <line x1="0" y1="380" x2="800" y2="380" stroke="#BFA68C" stroke-width="2"/>
+
+  <!-- Soft shadow under diffuser and headband -->
+  <ellipse cx="430" cy="392" rx="92" ry="14" fill="#4A5D6B" fill-opacity="0.14"/>
+  <ellipse cx="620" cy="396" rx="76" ry="10" fill="#4A5D6B" fill-opacity="0.12"/>
+
+  <!-- Gentle rising scent mist ribbons -->
+  <path d="M430,224 C422,190 446,162 432,126 C420,96 436,72 428,46" fill="none" stroke="url(#mistGrad)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M418,226 C402,194 416,162 400,130 C388,106 398,84 390,62" fill="none" stroke="url(#mistGrad)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M444,226 C460,196 446,168 462,138 C472,116 462,92 470,74" fill="none" stroke="url(#mistGrad)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Ceramic bedside diffuser -->
+  <path d="M358,382 C358,288 386,232 414,228 L446,228 C474,232 502,288 502,382 C502,388 494,392 486,392 L374,392 C366,392 358,388 358,382 Z" fill="url(#diffuserBody)"/>
+  <!-- Diffuser top opening -->
+  <ellipse cx="430" cy="229" rx="18" ry="4.5" fill="#4A5D6B" fill-opacity="0.45"/>
+  <!-- Slate accent base ring -->
+  <path d="M360,362 L500,362 C501,372 502,378 502,382 C502,388 494,392 486,392 L374,392 C366,392 358,388 358,382 C358,378 359,372 360,362 Z" fill="url(#diffuserBand)"/>
+  <!-- Warm breathing indicator light -->
+  <rect x="412" y="374" width="36" height="4" rx="2" fill="#C8A27C"/>
+
+  <!-- Resting fabric headband beside the diffuser -->
+  <path d="M562,386 C562,350 678,350 678,386 C678,396 658,402 620,402 C582,402 562,396 562,386 Z" fill="none" stroke="#4A5D6B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M578,365 C602,354 638,354 662,365" fill="none" stroke="#C8A27C" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Minimal botanical vase on left for calm warmth -->
+  <path d="M170,388 C166,350 176,322 186,314 L198,314 C208,322 218,350 214,388 Z" fill="#E8E1D8" stroke="#D5CBC0" stroke-width="1.5"/>
+  <path d="M192,314 C190,280 182,256 172,236" fill="none" stroke="#4A5D6B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M192,314 C198,284 208,262 220,246" fill="none" stroke="#4A5D6B" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="174" cy="252" rx="9" ry="4" transform="rotate(-30 174 252)" fill="#4A5D6B" fill-opacity="0.45"/>
+  <ellipse cx="212" cy="264" rx="9" ry="4" transform="rotate(28 212 264)" fill="#C8A27C" fill-opacity="0.65"/>
+  <ellipse cx="182" cy="276" rx="8" ry="3.5" transform="rotate(-22 182 276)" fill="#4A5D6B" fill-opacity="0.35"/>
+</svg>

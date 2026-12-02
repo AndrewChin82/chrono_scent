@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="s2-title s2-desc">
+  <title id="s2-title">Step 2: Headband reads emotional signature concept illustration</title>
+  <desc id="s2-desc">Minimal concept illustration of a soft headband surrounded by gentle wave lines.</desc>
+  <rect width="480" height="320" fill="#F4EFE9"/>
+  <!-- Gentle emotional resonance waves -->
+  <path d="M68,162 C110,126 150,198 192,162 C234,126 274,198 316,162 C358,126 386,184 414,162" fill="none" stroke="#C8A27C" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M68,180 C110,150 150,210 192,180 C234,150 274,210 316,180 C358,150 386,198 414,180" fill="none" stroke="#4A5D6B" stroke-width="2" stroke-linecap="round" stroke-opacity="0.35"/>
+  <!-- Minimalist soft headband arc -->
+  <path d="M142,202 C142,102 338,102 338,202" fill="none" stroke="#4A5D6B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M174,132 C214,108 266,108 306,132" fill="none" stroke="#C8A27C" stroke-width="4" stroke-linecap="round"/>
+  <!-- Soft sensor nodes -->
+  <circle cx="190" cy="126" r="5" fill="#FAF8F5"/>
+  <circle cx="240" cy="116" r="5" fill="#FAF8F5"/>
+  <circle cx="290" cy="126" r="5" fill="#FAF8F5"/>
+  <!-- Soft horizon line -->
+  <line x1="96" y1="264" x2="384" y2="264" stroke="#DED6CC" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

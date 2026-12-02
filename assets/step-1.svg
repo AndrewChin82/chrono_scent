@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="s1-title s1-desc">
+  <title id="s1-title">Step 1: Choose a memory concept illustration</title>
+  <desc id="s1-desc">Minimal calm illustration representing choosing a cherished memory in a quiet moment.</desc>
+  <rect width="480" height="320" fill="#F4EFE9"/>
+  <!-- Concentric quiet reflection ripples -->
+  <circle cx="240" cy="156" r="108" fill="#C8A27C" fill-opacity="0.10"/>
+  <circle cx="240" cy="156" r="76" fill="#C8A27C" fill-opacity="0.16"/>
+  <circle cx="240" cy="156" r="46" fill="#FAF8F5" stroke="#C8A27C" stroke-width="2"/>
+  <!-- Minimal botanical keepsake silhouette inside halo -->
+  <path d="M240,188 C240,164 240,144 240,124" fill="none" stroke="#4A5D6B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M240,162 C226,156 220,144 224,136 C234,138 240,148 240,162 Z" fill="#4A5D6B" fill-opacity="0.72"/>
+  <path d="M240,152 C254,146 260,134 256,126 C246,128 240,138 240,152 Z" fill="#C8A27C" fill-opacity="0.85"/>
+  <circle cx="240" cy="122" r="4" fill="#4A5D6B"/>
+  <!-- Soft horizon line -->
+  <line x1="96" y1="264" x2="384" y2="264" stroke="#DED6CC" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
